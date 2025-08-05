@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&family=Inconsolata:wght@200..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&family=Inconsolata:wght@200..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+
+textarea {
+    min-height: 400px;
+}
+body{
+    height:110%;
+    max-width: 100vw;
+    background-color: #EEE3CB;
+}
+#mailbox_name{
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size:24px;
+    padding-bottom: 10px;
+    
+}
+#page_top_user_email{
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size:28px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    
+
+}
+#username{
+    display: none;
+}
+#email_subject{
+    font-size: 40px;
+}
+#emails-view{
+    padding-bottom:20px;
+}
+.email_element{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    height:50px;   
+    border: 2px solid rgba(150, 126, 118, 0.2);
+    /*box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.1), 0px 8px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;*/
+    padding-bottom: -5px;
+    padding-top:10px;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+.email_element_top {
+    display: flex;
+    flex-direction: row;
+
+}
+
+#email_top_sender{
+    padding-right:7px;
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+#email_top_subject{
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: italic;
+}
+.email_element_bottom{
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size:14px;
+    padding-right: 10px;
+    color: #967E76;
+}
+#view-mail{
+    background-color: white;
+    padding: 100px;
+    margin-bottom: 50px;
+}
+
+#view-mail-top-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+}
+#view-mail-top-subject{
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size:28px;
+    width: 70%;
+}
+#view-mail-sender-recipents{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    max-height: 50px;
+    margin-bottom: 10px;
+    align-items: flex-start;
+
+}
+#view-mail-sender-recipents-left{
+    display: flex;
+    flex-direction: column;
+}
+#view-mail-sender-recipents-right{
+    
+}
+#view-mail-top-sender{
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size:20px;
+    line-height: 10px;
+}
+#view-mail-top-recipents{
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size:14px;
+    margin-top: -20px;
+}
+#archive-button{
+    color: #967E76;
+   
+}
+.archive_button{
+    width: 100px;
+    font-size:40px;
+}
+.material-icons{
+    font-size:40px;
+}
+#submit_button{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#reply-button button{
+    width: 200px;
+    height:50px;
+    background-color: #967E76;
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    color: white;
+    font-style: normal;
+    font-size:22px;
+    border:none;
+    margin-top: 20px;
+
+}
+#view-mail-bottom{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-end;
+}

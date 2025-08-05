@@ -1,0 +1,69 @@
+{% extends "mail/layout.html" %}
+{% load static %}
+
+{% block body %}
+    <h2 id="page_top_user_email">{{ request.user.email }}</h2>
+    <h2 id="username">{{request.user.username}}</h2>
+
+    <button class="btn btn-sm btn-outline-primary" id="inbox">Inbox</button>
+    <button class="btn btn-sm btn-outline-primary" id="compose">Compose</button>
+    <button class="btn btn-sm btn-outline-primary" id="sent">Sent</button>
+    <button class="btn btn-sm btn-outline-primary" id="archived">Archived</button>
+    <a class="btn btn-sm btn-outline-primary" id="logout" href="{% url 'logout' %}">Log Out</a>
+    <hr>
+
+    <div id="emails-view">
+        <div class="email_element">
+            
+        </div>
+            
+    </div>
+
+    <div id="view-mail">
+        <div id="view-mail-card">
+            <div id="view-mail-top">
+                <div id="view-mail-top-card">
+                    <p id="view-mail-top-subject"></p>
+                    <div id="archive-button">
+                    </div>
+                </div>
+                <div id="view-mail-sender-recipents">
+                    <div id="view-mail-sender-recipents-left">
+                        <p id="view-mail-top-sender"></p>
+                        <p id="view-mail-top-recipents"></p>
+                    </div>
+                    <div id="view-mail-sender-recipents-right">
+                        <p id="view-mail-top-timestamp"></p>
+                    </div> 
+                </div>
+                <p id="view-mail-top-body"></p>
+            </div>
+            <div id="view-mail-bottom">
+                
+                <div id="reply-button">
+                </div>
+            </div>
+        </div>          
+    </div>
+
+    <div id="compose-view">
+        <h3>New Email</h3>
+        <form id="compose-form">
+            <div class="form-group">
+                From: <input disabled class="form-control" value="{{ request.user.email }}"/>
+            </div>
+            <div class="form-group">
+                To: <input id="compose-recipients" class="form-control">
+            </div>
+            <div class="form-group">
+                <input class="form-control" id="compose-subject" placeholder="Subject">
+            </div>
+            <textarea class="form-control" id="compose-body" placeholder="Body"></textarea>
+            <input id="submit_button" type="submit" class="btn btn-primary" />
+        </form>
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{% static 'mail/inbox.js' %}"></script>
+{% endblock %}
